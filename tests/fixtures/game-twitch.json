@@ -1,0 +1,18 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 900,
+      "external_id": 488552,
+      "name": "Zelda speedrun",
+      "description": "Any% attempts",
+      "created": "2024-02-01T12:00:00",
+      "published": "2024-02-01T12:00:00",
+      "thumbnail": "https://static-cdn.jtvnw.net/zelda.jpg",
+      "view_count": 1520,
+      "language": "en"
+    }
+  ]
+}

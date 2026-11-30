@@ -1,0 +1,13 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 16536,
+      "name": "Official trailer",
+      "preview": "https://media.rawg.io/media/stories-previews/zelda.jpg",
+      "data": { "480": "https://steamcdn-a.akamaihd.net/zelda/movie480.mp4", "max": "https://steamcdn-a.akamaihd.net/zelda/movie_max.mp4" }
+    }
+  ]
+}

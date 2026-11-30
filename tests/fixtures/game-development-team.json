@@ -1,0 +1,19 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 1612,
+      "name": "Shigeru Miyamoto",
+      "slug": "shigeru-miyamoto",
+      "image": "https://media.rawg.io/media/persons/miyamoto.jpg",
+      "image_background": "https://media.rawg.io/media/games/zelda.jpg",
+      "games_count": 80,
+      "positions": [
+        { "id": 2, "name": "director", "slug": "director" },
+        { "id": 3, "name": "producer", "slug": "producer" }
+      ]
+    }
+  ]
+}

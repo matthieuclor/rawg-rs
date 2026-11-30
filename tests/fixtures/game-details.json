@@ -1,0 +1,76 @@
+{
+  "id": 25097,
+  "slug": "the-legend-of-zelda-a-link-to-the-past",
+  "name": "The Legend of Zelda: A Link to the Past",
+  "name_original": "The Legend of Zelda: A Link to the Past",
+  "description": "<p>Link must rescue Princess Zelda.</p>",
+  "description_raw": "Link must rescue Princess Zelda.",
+  "metacritic": 95,
+  "metacritic_platforms": [
+    { "metascore": 95, "url": "https://www.metacritic.com/game/snes/the-legend-of-zelda-a-link-to-the-past" }
+  ],
+  "metacritic_url": "https://www.metacritic.com/game/snes/the-legend-of-zelda-a-link-to-the-past",
+  "released": "1991-11-21",
+  "tba": false,
+  "updated": "2024-05-12T10:21:05",
+  "background_image": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg",
+  "background_image_additional": "https://media.rawg.io/media/screenshots/b5c/b5c5f8d4.jpg",
+  "website": "https://www.nintendo.com",
+  "rating": 4.43,
+  "rating_top": 5,
+  "ratings": [
+    { "id": 5, "title": "exceptional", "count": 412, "percent": 61.4 }
+  ],
+  "reactions": { "1": 4, "6": 2 },
+  "added": 3012,
+  "added_by_status": { "owned": 1500, "beaten": 900 },
+  "playtime": 6,
+  "screenshots_count": 12,
+  "movies_count": 1,
+  "creators_count": 4,
+  "achievements_count": 0,
+  "parent_achievements_count": 0,
+  "reddit_url": "https://www.reddit.com/r/zelda/",
+  "reddit_name": "r/zelda",
+  "reddit_description": "The Legend of Zelda subreddit",
+  "reddit_logo": "",
+  "reddit_count": 30,
+  "twitch_count": 2,
+  "youtube_count": 1000000,
+  "reviews_text_count": 9,
+  "ratings_count": 671,
+  "suggestions_count": 412,
+  "alternative_names": ["Zelda no Densetsu: Kamigami no Triforce"],
+  "parents_count": 0,
+  "additions_count": 0,
+  "game_series_count": 20,
+  "esrb_rating": { "id": 1, "name": "Everyone", "slug": "everyone" },
+  "platforms": [
+    {
+      "platform": { "id": 79, "name": "SNES", "slug": "snes" },
+      "released_at": "1991-11-21",
+      "requirements": { "minimum": "Super Nintendo", "recommended": null }
+    }
+  ],
+  "parent_platforms": [
+    { "platform": { "id": 7, "name": "Nintendo", "slug": "nintendo" } }
+  ],
+  "genres": [
+    { "id": 4, "name": "Action", "slug": "action", "games_count": 180000, "image_background": null }
+  ],
+  "stores": [
+    {
+      "id": 26890,
+      "store": { "id": 6, "name": "Nintendo Store", "slug": "nintendo", "domain": "nintendo.com", "games_count": 9000, "image_background": null }
+    }
+  ],
+  "tags": [
+    { "id": 31, "name": "Singleplayer", "slug": "singleplayer", "language": "eng", "games_count": 220000, "image_background": null }
+  ],
+  "developers": [
+    { "id": 16257, "name": "Nintendo", "slug": "nintendo", "games_count": 1200, "image_background": null }
+  ],
+  "publishers": [
+    { "id": 10681, "name": "Nintendo", "slug": "nintendo", "games_count": 1500, "image_background": null }
+  ]
+}

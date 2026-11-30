@@ -1,0 +1,77 @@
+{
+  "count": 2,
+  "next": "https://api.rawg.io/api/games?page=2",
+  "previous": null,
+  "results": [
+    {
+      "id": 25097,
+      "slug": "the-legend-of-zelda-a-link-to-the-past",
+      "name": "The Legend of Zelda: A Link to the Past",
+      "released": "1991-11-21",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg",
+      "rating": 4.43,
+      "rating_top": 5,
+      "ratings": [
+        { "id": 5, "title": "exceptional", "count": 412, "percent": 61.4 },
+        { "id": 4, "title": "recommended", "count": 210, "percent": 31.3 }
+      ],
+      "ratings_count": 671,
+      "reviews_text_count": 9,
+      "added": 3012,
+      "added_by_status": { "yet": 120, "owned": 1500, "beaten": 900, "toplay": 300, "dropped": 92, "playing": 100 },
+      "metacritic": 95,
+      "playtime": 6,
+      "suggestions_count": 412,
+      "updated": "2024-05-12T10:21:05",
+      "esrb_rating": { "id": 1, "name": "Everyone", "slug": "everyone" },
+      "platforms": [
+        {
+          "platform": { "id": 79, "name": "SNES", "slug": "snes" },
+          "released_at": "1991-11-21",
+          "requirements": null
+        }
+      ],
+      "parent_platforms": [
+        { "platform": { "id": 7, "name": "Nintendo", "slug": "nintendo" } }
+      ],
+      "genres": [
+        { "id": 4, "name": "Action", "slug": "action", "games_count": 180000, "image_background": "https://media.rawg.io/media/games/action.jpg" }
+      ],
+      "stores": [
+        {
+          "id": 26890,
+          "store": { "id": 6, "name": "Nintendo Store", "slug": "nintendo", "domain": "nintendo.com", "games_count": 9000, "image_background": "https://media.rawg.io/media/games/store.jpg" }
+        }
+      ],
+      "tags": [
+        { "id": 31, "name": "Singleplayer", "slug": "singleplayer", "language": "eng", "games_count": 220000, "image_background": "https://media.rawg.io/media/games/tag.jpg" }
+      ],
+      "short_screenshots": [
+        { "id": -1, "image": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg" },
+        { "id": 240412, "image": "https://media.rawg.io/media/screenshots/b5c/b5c5f8d4.jpg" }
+      ]
+    },
+    {
+      "id": 22511,
+      "slug": "super-metroid",
+      "name": "Super Metroid",
+      "released": null,
+      "tba": true,
+      "background_image": null,
+      "rating": 0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "playtime": 0,
+      "suggestions_count": 0,
+      "updated": "2024-01-01T00:00:00",
+      "esrb_rating": null,
+      "platforms": null
+    }
+  ]
+}

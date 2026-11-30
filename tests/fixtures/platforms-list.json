@@ -1,0 +1,9 @@
+{
+  "count": 2,
+  "next": null,
+  "previous": null,
+  "results": [
+    { "id": 79, "name": "SNES", "slug": "snes", "games_count": 950, "image_background": "https://media.rawg.io/media/games/snes.jpg", "image": null, "year_start": 1990, "year_end": 2003 },
+    { "id": 4, "name": "PC", "slug": "pc", "games_count": 500000, "image_background": null, "image": null, "year_start": null, "year_end": null }
+  ]
+}

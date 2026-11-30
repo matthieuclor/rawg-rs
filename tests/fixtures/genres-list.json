@@ -1,0 +1,8 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    { "id": 83, "name": "Platformer", "slug": "platformer", "games_count": 100000, "image_background": "https://media.rawg.io/media/games/platformer.jpg" }
+  ]
+}

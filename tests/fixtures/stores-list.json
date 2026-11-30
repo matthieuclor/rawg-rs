@@ -1,0 +1,8 @@
+{
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "results": [
+    { "id": 1, "name": "Steam", "domain": "store.steampowered.com", "slug": "steam", "games_count": 90000, "image_background": "https://media.rawg.io/media/games/steam.jpg" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "count": 1,
+  "next": "https://api.rawg.io/api/creators?page=2",
+  "previous": null,
+  "results": [
+    { "id": 1612, "name": "Shigeru Miyamoto", "slug": "shigeru-miyamoto", "image": null, "image_background": "https://media.rawg.io/media/games/zelda.jpg", "games_count": 80 }
+  ]
+}
