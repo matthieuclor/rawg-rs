@@ -18,7 +18,7 @@ The crate is not published on crates.io yet. Add it from Git:
 
 ```toml
 [dependencies]
-rawg-rs = { git = "https://github.com/<owner>/rawg-rs" }
+rawg-rs = { git = "https://github.com/matthieuclor/rawg-rs" }
 ```
 
 or from a local checkout:
@@ -102,7 +102,7 @@ let platforms = client.platforms().parents(&ListQuery::page(1)).await?;
 # }
 ```
 
-`trailers`, `achievements`, `reddit`, `twitch` and `youtube` are returned as pages, as the API does, although the OpenAPI specification declares a single object. `suggested` is only available to business and enterprise API users.
+`trailers`, `achievements`, `reddit`, `twitch` and `youtube` are returned as pages, as the API does, although the OpenAPI specification declares a single object. `suggested`, `twitch` and `youtube` are only available to business and enterprise API users: with a free key RAWG answers `401`, returned as `Error::Api { status: 401, .. }`.
 
 Images are full URLs on `media.rawg.io`. `resized_image(url, width)` and `cropped_image(url, width, height)` rewrite them so RAWG serves a smaller version; other URLs are returned unchanged.
 

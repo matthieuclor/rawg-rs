@@ -40,7 +40,8 @@ pub struct GameParentPlatform {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct GameStoreLink {
-    pub id: u64,
+    pub id: Option<u64>,
+    pub url: Option<String>,
     pub store: Store,
 }
 
@@ -210,6 +211,8 @@ pub struct Screenshot {
     pub image: String,
     #[serde(default)]
     pub hidden: bool,
+    #[serde(default)]
+    pub is_deleted: bool,
     #[serde(default)]
     pub width: u32,
     #[serde(default)]
