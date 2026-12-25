@@ -7,7 +7,7 @@ Async Rust client for the [RAWG Video Games Database](https://rawg.io/apidocs) A
 - Every endpoint of the API (30 endpoints): games, additions, series, parent games, development team, screenshots, stores, achievements, trailers, Reddit, suggestions, Twitch, YouTube, creators, creator roles, developers, publishers, genres, platforms, parent platforms, stores, tags
 - Resource-oriented API: `client.games().list(&query)`, `client.game("portal-2").screenshots(&query)`
 - Detail endpoints take a numeric id or a slug
-- Release dates as `chrono::NaiveDate`, counts that RAWG sometimes sends as strings normalized to `u64`
+- Release dates as `time::Date`, counts that RAWG sometimes sends as strings normalized to `u64`
 - Image helpers to ask RAWG for resized or cropped images
 - Configurable timeout, dedicated rate limit error with `Retry-After`
 - `reqwest` with `rustls`, no OpenSSL, and no `reqwest` type in the public API

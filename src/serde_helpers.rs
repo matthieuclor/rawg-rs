@@ -1,13 +1,13 @@
-use chrono::NaiveDate;
 use serde::{Deserialize, Deserializer, de::Error};
+use time::{Date, macros::format_description};
 
-pub(crate) fn date<'de, D: Deserializer<'de>>(
-    deserializer: D,
-) -> Result<Option<NaiveDate>, D::Error> {
+pub(crate) fn date<'de, D: Deserializer<'de>>(deserializer: D) -> Result<Option<Date>, D::Error> {
     match Option::<String>::deserialize(deserializer)? {
-        Some(text) if !text.is_empty() => NaiveDate::parse_from_str(&text, "%Y-%m-%d")
-            .map(Some)
-            .map_err(D::Error::custom),
+        Some(text) if !text.is_empty() => {
+            Date::parse(&text, format_description!("[year]-[month]-[day]"))
+                .map(Some)
+                .map_err(D::Error::custom)
+        }
         _ => Ok(None),
     }
 }

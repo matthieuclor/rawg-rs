@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 
-use chrono::NaiveDate;
 use serde::{Deserialize, Serialize};
+use time::Date;
 
 use crate::{
     Client, Developer, Error, Genre, Id, ListQuery, Page, Publisher, Reference, Store, Tag,
@@ -29,7 +29,7 @@ pub struct Requirements {
 pub struct GamePlatform {
     pub platform: Reference,
     #[serde(default, deserialize_with = "crate::serde_helpers::date")]
-    pub released_at: Option<NaiveDate>,
+    pub released_at: Option<Date>,
     pub requirements: Option<Requirements>,
 }
 
@@ -66,7 +66,7 @@ pub struct Game {
     pub slug: String,
     pub name: String,
     #[serde(default, deserialize_with = "crate::serde_helpers::date")]
-    pub released: Option<NaiveDate>,
+    pub released: Option<Date>,
     #[serde(default)]
     pub tba: bool,
     pub background_image: Option<String>,
@@ -119,7 +119,7 @@ pub struct GameDetails {
     pub metacritic_platforms: Vec<MetacriticPlatform>,
     pub metacritic_url: Option<String>,
     #[serde(default, deserialize_with = "crate::serde_helpers::date")]
-    pub released: Option<NaiveDate>,
+    pub released: Option<Date>,
     #[serde(default)]
     pub tba: bool,
     pub updated: Option<String>,

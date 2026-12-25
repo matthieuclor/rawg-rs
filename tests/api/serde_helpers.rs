@@ -1,6 +1,6 @@
-use chrono::NaiveDate;
 use rawg_rs::{Error, GamesQuery, ListQuery};
 use serde_json::json;
+use time::macros::date;
 use wiremock::{Mock, ResponseTemplate, matchers::method};
 
 use crate::common::mock_client;
@@ -29,10 +29,7 @@ async fn dates_are_parsed_and_empty_dates_are_none() {
     .unwrap();
     let dates: Vec<_> = page.results.iter().map(|game| game.released).collect();
 
-    assert_eq!(
-        dates,
-        vec![NaiveDate::from_ymd_opt(1991, 11, 21), None, None, None]
-    );
+    assert_eq!(dates, vec![Some(date!(1991 - 11 - 21)), None, None, None]);
 }
 
 #[tokio::test]
